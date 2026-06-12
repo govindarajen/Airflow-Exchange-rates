@@ -1,3 +1,4 @@
 /.venv
 /logs
 /dags/__pycache__/*
+/plugins/exchange_pipeline/__pycache__/*
